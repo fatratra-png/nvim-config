@@ -14,6 +14,8 @@ Guide de prise en main complet : [`CHEATSHEET.md`](CHEATSHEET.md).
 - `lua/config/maven.lua` — commandes Maven
 - `lua/plugins/haxe.lua` — Haxe : LSP (vshaxe), coloration Tree-sitter, `:make`
   sur le `.hxml` du projet, icônes orange/jaune
+- `lua/plugins/openfl.lua` — OpenFL/Lime : LSP branché sur `project.xml`
+  (`lime display html5`), `:Openfl test html5`, icône éclair bleue
 - `lua/polish.lua` — autosave + setup final
 
 ## Raccourcis utiles
