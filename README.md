@@ -16,6 +16,8 @@ Guide de prise en main complet : [`CHEATSHEET.md`](CHEATSHEET.md).
   sur le `.hxml` du projet, icônes orange/jaune
 - `lua/plugins/openfl.lua` — OpenFL/Lime : LSP branché sur `project.xml`
   (`lime display html5`), `:Openfl test html5`, icône éclair bleue
+- `lua/plugins/heaps.lua` — Heaps : `:HeapsRun` (compile `compile.hxml` puis
+  lance le `.hl` avec HashLink), icônes `.hl` et dossier `res/`
 - `lua/polish.lua` — autosave + setup final
 
 ## Raccourcis utiles
