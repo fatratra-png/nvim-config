@@ -20,6 +20,13 @@ nvim                                   # lazy.nvim installs everything on first 
 You need Neovim 0.11+, Git and a [Nerd Font](https://www.nerdfonts.com) in your terminal.
 The AstroNvim core comes from my fork, `fatratra-png/astronvim-config`.
 
+To open a single project in [Neovide](https://neovide.dev), with the explorer showing only that folder:
+
+```sh
+ln -s ~/.config/nvim/bin/neo ~/.local/bin/neo   # once
+cd ~/path/to/project && neo
+```
+
 ## Languages
 
 | Language | What you get |

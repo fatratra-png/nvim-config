@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+# Open Neovide in the current directory, so neo-tree shows only this project.
+# XWayland lets GNOME draw the themed title bar.
+exec env -u WAYLAND_DISPLAY "$HOME/.local/bin/neovide" "$@"
