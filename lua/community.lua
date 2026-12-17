@@ -9,4 +9,5 @@ return {
   { import = "astrocommunity.pack.html-css" },
   { import = "astrocommunity.pack.svelte" },
   { import = "astrocommunity.pack.tailwindcss" },
+  { import = "astrocommunity.pack.nim" },
 }
