@@ -10,4 +10,5 @@ return {
   { import = "astrocommunity.pack.svelte" },
   { import = "astrocommunity.pack.tailwindcss" },
   { import = "astrocommunity.pack.nim" },
+  { import = "astrocommunity.pack.scala" },
 }
