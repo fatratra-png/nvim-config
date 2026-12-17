@@ -7,3 +7,6 @@ vim.api.nvim_create_autocmd({ "FocusLost", "InsertLeave", "TextChanged" }, {
     if vim.bo.modified and vim.bo.buftype == "" then vim.cmd "silent! write" end
   end,
 })
+
+-- Neovide: a Nerd Font so the icons render
+if vim.g.neovide then vim.o.guifont = "JetBrainsMono Nerd Font:h11" end
