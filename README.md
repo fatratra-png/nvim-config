@@ -19,6 +19,7 @@ Guide de prise en main complet : [`CHEATSHEET.md`](CHEATSHEET.md).
 - `lua/plugins/heaps.lua` — Heaps : `:HeapsRun` (compile `compile.hxml` puis
   lance le `.hl` avec HashLink), icônes `.hl` et dossier `res/`
 - `lua/plugins/nim.lua` — icônes Nim jaunes (`.nim`, `.nims`, `.nimble`, `nim.cfg`)
+- `lua/plugins/v.lua` — langage V : LSP v-analyzer, Tree-sitter, icônes bleues
 - `lua/polish.lua` — autosave + setup final
 
 ## Raccourcis utiles
