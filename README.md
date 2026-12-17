@@ -1,45 +1,73 @@
-# nvim — AstroNvim v6
+<p align="center">
+  <img src="docs/logo.svg" alt="nvim-config" width="420">
+</p>
 
-Configuration basée sur AstroNvim v6, avec le core installé depuis ton fork
-`fatratra-png/astronvim-config`.
+<p align="center">
+  My Neovim setup, built on <a href="https://astronvim.com">AstroNvim v6</a>, with first-class support for
+  Haxe, OpenFL, Heaps, Nim, V and Scala on top of the usual web and JVM languages.
+</p>
 
-Guide de prise en main complet : [`CHEATSHEET.md`](CHEATSHEET.md).
+![Editing a plugin file with the neo-tree explorer open](docs/screenshots/editor.png)
 
-## Structure
+## Install
 
-- `lua/lazy_setup.lua` — bootstrap lazy.nvim + options AstroNvim
-- `lua/community.lua` — packs AstroCommunity (lua, java, kotlin, typescript,
-  python, html/css, svelte, tailwind, nim, scala)
-- `lua/plugins/` — personnalisations (astrocore, astroui, astrolsp, user)
-- `lua/config/maven.lua` — commandes Maven
-- `lua/plugins/haxe.lua` — Haxe : LSP (vshaxe), coloration Tree-sitter, `:make`
-  sur le `.hxml` du projet, icônes orange/jaune
-- `lua/plugins/openfl.lua` — OpenFL/Lime : LSP branché sur `project.xml`
-  (`lime display html5`), `:Openfl test html5`, icône éclair bleue
-- `lua/plugins/heaps.lua` — Heaps : `:HeapsRun` (compile `compile.hxml` puis
-  lance le `.hl` avec HashLink), icônes `.hl` et dossier `res/`
-- `lua/plugins/nim.lua` — icônes Nim jaunes (`.nim`, `.nims`, `.nimble`, `nim.cfg`)
-- `lua/plugins/v.lua` — langage V : LSP v-analyzer, Tree-sitter, icônes bleues
-- `lua/plugins/scala.lua` — Metals limité à Scala/sbt (Java reste à jdtls),
-  icônes rouges/orange
-- `lua/polish.lua` — autosave + setup final
+```sh
+mv ~/.config/nvim ~/.config/nvim.bak   # keep your old config
+git clone https://github.com/fatratra-png/nvim-config ~/.config/nvim
+nvim                                   # lazy.nvim installs everything on first launch
+```
 
-## Raccourcis utiles
+You need Neovim 0.11+, Git and a [Nerd Font](https://www.nerdfonts.com) in your terminal.
+The AstroNvim core comes from my fork, `fatratra-png/astronvim-config`.
 
-- `<Space>e` neo-tree · `-` Oil
-- `<Space>ff` fichiers · `<Space>fw` grep · `<Space>fb` buffers (snacks picker)
-- `<Space>lf` ou `<Space>cf` formater le buffer
-- `<Space>ntr` test le plus proche · `<Space>ntf` tests du fichier ·
-  `<Space>nts` résumé · `<Space>nto` sortie
-- `:Mvn`, `:MvnClean`, `:MvnTest`, `:MvnPackage`, `:MvnInstall`, ...
-- `:Mason` gérer les LSP/outils · `:Lazy` gérer les plugins · `:checkhealth`
+## Languages
+
+| Language | What you get |
+| --- | --- |
+| Lua, Java, Kotlin, TypeScript, Python, HTML/CSS, Svelte, Tailwind | AstroCommunity packs (LSP, formatter, Tree-sitter) |
+| Haxe | vshaxe LSP, Tree-sitter, `:make` on the project's `.hxml`, orange/yellow icons |
+| OpenFL / Lime | LSP rooted at `project.xml` (`lime display html5`), `:Openfl test html5`, blue bolt icon |
+| Heaps | `:HeapsRun` compiles `compile.hxml` and runs the `.hl` with HashLink, icons for `.hl` and `res/` |
+| Nim | AstroCommunity pack, yellow icons for `.nim`, `.nims`, `.nimble`, `nim.cfg` |
+| V | v-analyzer LSP, Tree-sitter, blue icons |
+| Scala | Metals for Scala/sbt only (Java stays on jdtls), red/orange icons |
+
+Maven commands are built in: `:Mvn`, `:MvnClean`, `:MvnTest`, `:MvnPackage`, `:MvnInstall`.
+
+## Find anything
+
+![Snacks file picker with a live preview](docs/screenshots/picker.png)
+
+| Keys | Action |
+| --- | --- |
+| `<Space>ff` / `<Space>fw` / `<Space>fb` | Find files / grep / buffers |
+| `<Space>e` · `-` | Toggle neo-tree · open Oil |
+| `<Space>lf` or `<Space>cf` | Format the buffer |
+| `<Space>ntr` / `<Space>ntf` | Run the nearest test / the file's tests |
+| `<Space>nts` / `<Space>nto` | Test summary / test output |
+| `:Mason` · `:Lazy` · `:checkhealth` | Manage LSPs and tools · plugins · health |
+
+## Every key is one press away
+
+Press `<Space>` and wait: which-key lists every mapping.
+
+![which-key popup listing the leader mappings](docs/screenshots/whichkey.png)
+
+A full walkthrough (in French) lives in [`CHEATSHEET.md`](CHEATSHEET.md).
+
+## Layout
+
+```
+lua/
+├── lazy_setup.lua    lazy.nvim bootstrap + AstroNvim options
+├── community.lua     AstroCommunity packs
+├── config/maven.lua  Maven commands
+├── plugins/          astrocore, astroui, astrolsp, user + one file per language
+└── polish.lua        autosave + final setup
+```
 
 ## Notes
 
-- Le fork n'a pas de tags Git : pas de pin de version (`pin_plugins = false`),
-  le core suit `main` du fork.
-- Le LSP Kotlin tourne avec le JDK 21 (`~/.jdks/ms-21.0.11`) car son
-  compilateur embarqué ne supporte pas Java 25.
-- Pour ajouter Dart/Go : ajouter `{ import = "astrocommunity.pack.dart" }` (ou
-  `go`) dans `lua/community.lua`, puis `:Lazy sync`.
-- Ancienne config sauvegardée dans `~/.config/nvim.bak-2026-11-19`.
+- The fork has no Git tags, so versions are not pinned (`pin_plugins = false`) and the core follows the fork's `main`.
+- The Kotlin LSP runs on JDK 21 (`~/.jdks/ms-21.0.11`), because its bundled compiler doesn't support Java 25.
+- To add Dart or Go, add `{ import = "astrocommunity.pack.dart" }` (or `go`) to `lua/community.lua`, then run `:Lazy sync`.
