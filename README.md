@@ -9,7 +9,7 @@ Guide de prise en main complet : [`CHEATSHEET.md`](CHEATSHEET.md).
 
 - `lua/lazy_setup.lua` — bootstrap lazy.nvim + options AstroNvim
 - `lua/community.lua` — packs AstroCommunity (lua, java, kotlin, typescript,
-  python, html/css, svelte, tailwind, nim)
+  python, html/css, svelte, tailwind, nim, scala)
 - `lua/plugins/` — personnalisations (astrocore, astroui, astrolsp, user)
 - `lua/config/maven.lua` — commandes Maven
 - `lua/plugins/haxe.lua` — Haxe : LSP (vshaxe), coloration Tree-sitter, `:make`
@@ -20,6 +20,8 @@ Guide de prise en main complet : [`CHEATSHEET.md`](CHEATSHEET.md).
   lance le `.hl` avec HashLink), icônes `.hl` et dossier `res/`
 - `lua/plugins/nim.lua` — icônes Nim jaunes (`.nim`, `.nims`, `.nimble`, `nim.cfg`)
 - `lua/plugins/v.lua` — langage V : LSP v-analyzer, Tree-sitter, icônes bleues
+- `lua/plugins/scala.lua` — Metals limité à Scala/sbt (Java reste à jdtls),
+  icônes rouges/orange
 - `lua/polish.lua` — autosave + setup final
 
 ## Raccourcis utiles
