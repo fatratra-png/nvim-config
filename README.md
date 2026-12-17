@@ -12,6 +12,8 @@ Guide de prise en main complet : [`CHEATSHEET.md`](CHEATSHEET.md).
   python, html/css, svelte, tailwind)
 - `lua/plugins/` — personnalisations (astrocore, astroui, astrolsp, user)
 - `lua/config/maven.lua` — commandes Maven
+- `lua/plugins/haxe.lua` — Haxe : LSP (vshaxe), coloration Tree-sitter, `:make`
+  sur le `.hxml` du projet, icônes orange/jaune
 - `lua/polish.lua` — autosave + setup final
 
 ## Raccourcis utiles
