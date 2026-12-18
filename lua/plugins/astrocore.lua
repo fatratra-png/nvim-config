@@ -30,6 +30,9 @@ return {
         },
         ["<Leader>nt"] = { desc = "Tests" },
       },
+      i = {
+        ["jk"] = { "<Esc>", desc = "Exit insert mode" },
+      },
       v = {
         ["<C-c>"] = { '"+y', desc = "Yank to system clipboard" },
       },
