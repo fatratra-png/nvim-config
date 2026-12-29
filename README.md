@@ -4,7 +4,7 @@
 
 <p align="center">
   My Neovim setup, built on <a href="https://astronvim.com">AstroNvim v6</a>, with first-class support for
-  Haxe, OpenFL, Heaps, Nim, V and Scala on top of the usual web and JVM languages.
+  Haxe, OpenFL, Heaps, Nim, V, Scala, Rockstar and LOLCODE on top of the usual web and JVM languages.
 </p>
 
 ![Editing a plugin file with the neo-tree explorer open](docs/screenshots/editor.png)
@@ -38,6 +38,8 @@ cd ~/path/to/project && neo
 | Nim | AstroCommunity pack, yellow icons for `.nim`, `.nims`, `.nimble`, `nim.cfg` |
 | V | v-analyzer LSP, Tree-sitter, blue icons |
 | Scala | Metals for Scala/sbt only (Java stays on jdtls), red/orange icons |
+| Rockstar | Highlighting for `.rock` (poetic literals included), `:make` runs the file with [`rockstar`](https://github.com/RockstarLang/rockstar), red guitar icon |
+| LOLCODE | Highlighting for `.lol`, `:make` runs the file with [`lci`](https://github.com/justinmeza/lci), orange cat icon |
 
 Maven commands are built in: `:Mvn`, `:MvnClean`, `:MvnTest`, `:MvnPackage`, `:MvnInstall`.
 
@@ -71,6 +73,7 @@ lua/
 ├── config/maven.lua  Maven commands
 ├── plugins/          astrocore, astroui, astrolsp, user + one file per language
 └── polish.lua        autosave + final setup
+ftplugin/, syntax/    Rockstar and LOLCODE (no LSP or usable Tree-sitter parser exists)
 ```
 
 ## Notes
